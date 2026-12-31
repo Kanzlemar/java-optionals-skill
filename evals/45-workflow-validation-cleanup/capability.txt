@@ -1,1 +1,1 @@
-Implement Java Optional fallback logic without eager fallback work or presence-check value reads.
+Refactor validation logic to improve maintainability using Optional pipeline patterns.
