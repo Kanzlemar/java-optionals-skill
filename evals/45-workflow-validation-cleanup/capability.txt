@@ -1,1 +1,1 @@
-Refactor validation logic to improve maintainability using Optional pipeline patterns.
+Refactor multi-field Optional validation so each configured value is bound once instead of checked and then reopened, while preserving the warnings.
